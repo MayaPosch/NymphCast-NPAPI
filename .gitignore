@@ -1,0 +1,6 @@
+*.zip
+*-master/
+.txt
+obj/
+lib/
+doc/colonelpanic/
